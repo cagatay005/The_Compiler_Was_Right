@@ -7,7 +7,7 @@ what the C++ standard says it should. This repository holds the complete, builda
 first volume: the program that shows each bug, the experiments I used to understand it (sanitizer runs,
 assembly, benchmarks, variants), and the fixes.
 
-> 🚧 Work in progress: 4 of 20 bugs added so far, one new folder every week.
+> 🚧 Work in progress: 5 of 20 bugs added so far, one new folder every week.
 
 ## Bugs
 
@@ -17,6 +17,7 @@ assembly, benchmarks, variants), and the fixes.
 | 02 | [Returning a `std::span` to a local array](bug02/) | lifetime |
 | 03 | [16 MB array on an 8 MB stack](bug03/) | stack limits |
 | 04 | [One raw pointer, two `std::unique_ptr` owners](bug04/) | ownership |
+| 05 | [`std::shared_ptr` cycle: destructors never run](bug05/) | ownership |
 
 ## Layout
 
