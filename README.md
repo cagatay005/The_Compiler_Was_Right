@@ -7,7 +7,7 @@ what the C++ standard says it should. This repository holds the complete, builda
 first volume: the program that shows each bug, the experiments I used to understand it (sanitizer runs,
 assembly, benchmarks, variants), and the fixes.
 
-> 🚧 Work in progress: 7 of 20 bugs added so far, one new folder every week.
+> 🚧 Work in progress: 8 of 20 bugs added so far, one new folder every week.
 
 ## Bugs
 
@@ -20,6 +20,7 @@ assembly, benchmarks, variants), and the fixes.
 | 05 | [`std::shared_ptr` cycle: destructors never run](bug05/) | ownership |
 | 06 | [`make_shared` + `weak_ptr` keeps 64 KB alive](bug06/) | ownership |
 | 07 | [Static initialization order across .cpp files](bug07/) | initialisation |
+| 08 | [`release()` on a `monotonic_buffer_resource` under a live vector](bug08/) | allocators / lifetime |
 
 ## Layout
 
