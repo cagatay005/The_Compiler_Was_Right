@@ -1,0 +1,23 @@
+// bug11_broken.cpp -- a 4 MB frame with a "harmless" empty destructor
+#include <cstddef>
+#include <cstdint>
+#include <vector>
+#include "frame_demo.hpp"
+
+constexpr std::size_t kW = 1024, kH = 1024, kBytes = kW * kH * 4;  // RGBA
+
+class FrameBuffer {
+public:
+    explicit FrameBuffer(int id) : id_{id}, pixels_(kBytes, 0x7f) {}
+    ~FrameBuffer() {}            // "for debugging later" -- empty on purpose
+
+    int id() const { return id_; }
+    std::size_t size() const { return pixels_.size(); }
+    const std::uint8_t* data() const { return pixels_.data(); }
+
+private:
+    int id_;
+    std::vector<std::uint8_t> pixels_;
+};
+
+int main() { run_demo<FrameBuffer>(); }
