@@ -7,7 +7,7 @@ what the C++ standard says it should. This repository holds the complete, builda
 first volume: the program that shows each bug, the experiments I used to understand it (sanitizer runs,
 assembly, benchmarks, variants), and the fixes.
 
-> 🚧 Work in progress: 10 of 20 bugs added so far, one new folder every week.
+> 🚧 Work in progress: 11 of 20 bugs added so far, one new folder every week.
 
 ## Bugs
 
@@ -23,6 +23,7 @@ assembly, benchmarks, variants), and the fixes.
 | 08 | [`release()` on a `monotonic_buffer_resource` under a live vector](bug08/) | allocators / lifetime |
 | 09 | [Reading a moved-from struct](bug09/) | moves |
 | 10 | [Moving a `pmr::vector` between arenas copies](bug10/) | allocators |
+| 11 | [Empty destructor turns `std::move` into a 4 MB copy](bug11/) | special members |
 
 ## Layout
 
