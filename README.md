@@ -7,7 +7,7 @@ what the C++ standard says it should. This repository holds the complete, builda
 first volume: the program that shows each bug, the experiments I used to understand it (sanitizer runs,
 assembly, benchmarks, variants), and the fixes.
 
-> 🚧 Work in progress: 12 of 20 bugs added so far, one new folder every week.
+> 🚧 Work in progress: 13 of 20 bugs added so far, one new folder every week.
 
 ## Bugs
 
@@ -25,6 +25,7 @@ assembly, benchmarks, variants), and the fixes.
 | 10 | [Moving a `pmr::vector` between arenas copies](bug10/) | allocators |
 | 11 | [Empty destructor turns `std::move` into a 4 MB copy](bug11/) | special members |
 | 12 | [`delete[]` before `new[]` in `operator=`](bug12/) | assignment |
+| 13 | [Self-assignment reads freed memory](bug13/) | assignment |
 
 ## Layout
 
