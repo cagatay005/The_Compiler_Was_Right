@@ -7,7 +7,7 @@ what the C++ standard says it should. This repository holds the complete, builda
 first volume: the program that shows each bug, the experiments I used to understand it (sanitizer runs,
 assembly, benchmarks, variants), and the fixes.
 
-> 🚧 Work in progress: 16 of 20 bugs added so far, one new folder every week.
+> 🚧 Work in progress: 17 of 20 bugs added so far, one new folder every week.
 
 ## Bugs
 
@@ -29,6 +29,7 @@ assembly, benchmarks, variants), and the fixes.
 | 14 | [`return std::move(result);` breaks NRVO](bug14/) | returning & moving |
 | 15 | [Move constructor without `noexcept`](bug15/) | special members / noexcept |
 | 16 | [`const_cast` write to a string literal](bug16/) | const illusions |
+| 17 | [`const` method mutates through a pointer member](bug17/) | const illusions |
 
 ## Layout
 
