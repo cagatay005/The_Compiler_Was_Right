@@ -7,7 +7,7 @@ what the C++ standard says it should. This repository holds the complete, builda
 first volume: the program that shows each bug, the experiments I used to understand it (sanitizer runs,
 assembly, benchmarks, variants), and the fixes.
 
-> 🚧 Work in progress: 18 of 20 bugs added so far, one new folder every week.
+> 🚧 Work in progress: 19 of 20 bugs added so far, one new folder every week.
 
 ## Bugs
 
@@ -31,6 +31,7 @@ assembly, benchmarks, variants), and the fixes.
 | 16 | [`const_cast` write to a string literal](bug16/) | const illusions |
 | 17 | [`const` method mutates through a pointer member](bug17/) | const illusions |
 | 18 | [Getters/setters break a class invariant](bug18/) | invariants |
+| 19 | [`uint32_t` timestamp subtraction wraps](bug19/) | integers |
 
 ## Layout
 
